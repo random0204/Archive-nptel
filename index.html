@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Certificate</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: white;
+    }
+
+    button {
+      background-color: #337ab7;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #286090;
+    }
+  </style>
+</head>
+<body>
+  <button id="certificateBtn">Course Certificate</button>
+
+  <script>
+    document.getElementById("certificateBtn").addEventListener("click", function() {
+      // Replace 'certificate.pdf' with your actual PDF file name
+      window.open("Nptel cert.pdf", "_blank");
+    });
+  </script>
+</body>
+</html>
